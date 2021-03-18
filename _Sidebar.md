@@ -1,5 +1,4 @@
 # Project-Z
 All about Business Intelligence (BI)
 
-1. [Introduction]
-[Introduction]
+1. [[Introduction]]
