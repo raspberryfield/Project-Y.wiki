@@ -3,7 +3,8 @@
 ## Index
 - [Markdown](#markdown)
     - [MarkText](#marktext)  
-    - [ReText](#retext)
+    - [ReText](#retext)  
+    - [Visual Studio Code](#visual-studio-code)
 
 
 ## Markdown
