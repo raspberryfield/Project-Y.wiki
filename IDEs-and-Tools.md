@@ -44,3 +44,8 @@ ReText is the editor I use the most. Please support it here: [https://github.com
 Install ReText with the following command:  
 `$ apt install retext`
 
+### Visual Studio Code
+You can also edit markdown files in visual studio code, read more about it here:  
+[https://code.visualstudio.com/docs/languages/markdown](https://code.visualstudio.com/docs/languages/markdown)  
+
+Back to [Index](#index)  
