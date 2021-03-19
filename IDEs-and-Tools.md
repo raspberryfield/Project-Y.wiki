@@ -16,10 +16,10 @@ MarkText is a good editor for more comprehensive documentation in markdown. You 
 For Linux, MarkText comes as an .AppImage file (an executable file that doesn't need installation).
 
 Make sure that the downloaded file has the right permission to be executable  
-    $ chmod +x marktext-%version%-x86_64.AppImage
+    `$ chmod +x marktext-%version%-x86_64.AppImage`
 
 You can run it from terminal with this command:  
-    $ ./marktext-%version%-x86_64.AppImage
+    `$ ./marktext-%version%-x86_64.AppImage`
 
 > Tip! Save all .appimage files in one directory, e.g. Apps.
 
