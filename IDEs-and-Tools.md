@@ -36,3 +36,10 @@ If you want the .appimage file to be integrated with your desktop, you need to m
     Categories=Development
 
 *~/.local/share/applications/marktext.desktop*
+
+### ReText
+ReText is the editor I use the most. Please support it here: [https://github.com/retext-project](https://github.com/retext-project)
+
+Install ReText with the following command:  
+`$ apt install retext`
+
