@@ -5,7 +5,8 @@
     - [MarkText](#marktext)  
     - [ReText](#retext)  
     - [Visual Studio Code](#visual-studio-code)
-
+    - [Git](#git)
+    - [YAML](#yaml)
 
 ## Markdown
 
@@ -61,13 +62,13 @@ YAML is a data-serialization language. It is often used for configuration files.
 
 To validate a YAML file, one can use **yamllint**.
 
-Install yamllint:
-    $ sudo apt-get install yamllint
+Install yamllint:  
+    `$ sudo apt-get install yamllint`
 
 Help:
-    $ yamllint -h
+    `$ yamllint -h`
 
 Usage:
-    $ yamllint <my-file.yml>  
+    `$ yamllint <my-file.yml>`  
 
 Back to [Index](#index) 
