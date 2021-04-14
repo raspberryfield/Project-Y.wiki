@@ -5,8 +5,8 @@
     - [MarkText](#marktext)  
     - [ReText](#retext)  
     - [Visual Studio Code](#visual-studio-code)
-    - [Git](#git)
-    - [YAML](#yaml)
+- [Git](#git)
+- [YAML](#yaml)
 
 ## Markdown
 
@@ -65,10 +65,10 @@ To validate a YAML file, one can use **yamllint**.
 Install yamllint:  
     `$ sudo apt-get install yamllint`
 
-Help:
+Help:  
     `$ yamllint -h`
 
-Usage:
+Usage:  
     `$ yamllint <my-file.yml>`  
 
 Back to [Index](#index) 
