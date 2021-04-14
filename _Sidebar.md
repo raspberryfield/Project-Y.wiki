@@ -6,4 +6,5 @@ All about Business Intelligence (BI)
     2.1 [Introduction to Docker](Docker#introduction-to-docker)
 3. [[IDEs and Tools]]  
     3.1 [Markdown](ides-and-tools#markdown)
+    3.2 [Git](ides-and-tools#git)
 
