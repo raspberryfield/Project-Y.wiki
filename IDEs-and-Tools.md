@@ -50,3 +50,8 @@ You can also edit markdown files in visual studio code, read more about it here:
 [https://code.visualstudio.com/docs/languages/markdown](https://code.visualstudio.com/docs/languages/markdown)  
 
 Back to [Index](#index)  
+
+## Git  
+Git is the version handling program of this project. Git is by far the most popular version handling program. As a developer, git should be in your toolbox of known programs.  
+
+Back to [Index](#index) 
