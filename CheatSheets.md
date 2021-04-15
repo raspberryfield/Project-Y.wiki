@@ -1,4 +1,0 @@
-# Cheat Sheets
-
-## Git
-
