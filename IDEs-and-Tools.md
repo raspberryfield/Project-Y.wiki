@@ -5,7 +5,8 @@
     - [MarkText](#marktext)  
     - [ReText](#retext)  
     - [Visual Studio Code](#visual-studio-code)
-
+- [Git](#git)
+- [YAML](#yaml)
 
 ## Markdown
 
@@ -53,5 +54,21 @@ Back to [Index](#index)
 
 ## Git  
 Git is the version handling program of this project. Git is by far the most popular version handling program. As a developer, git should be in your toolbox of known programs.  
+
+Back to [Index](#index)  
+
+## YAML
+YAML is a data-serialization language. It is often used for configuration files. Docker compose uses  YAML files. The file extension for YAML is .yaml or .yml (.yml is the most commonly used).  
+
+To validate a YAML file, one can use **yamllint**.
+
+Install yamllint:  
+    `$ sudo apt-get install yamllint`
+
+Help:  
+    `$ yamllint -h`
+
+Usage:  
+    `$ yamllint <my-file.yml>`  
 
 Back to [Index](#index) 
