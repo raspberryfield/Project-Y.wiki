@@ -4,7 +4,7 @@
 
 ### Bash (terminal)
 Cancel/stop program:  
-    `Ctrl+c`
+    `$ Ctrl+c`
 
 ## Git
 Based on git cheat sheet from Atlassian and Rebellab.
