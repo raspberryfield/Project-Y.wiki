@@ -1,7 +1,13 @@
 # Cheat Sheets
-Based on git cheat sheet from Atlassian and Rebellab.
+
+## Linux Command Line
+
+### Bash (terminal)
+Cancel/stop program:  
+    `Ctrl+c`
 
 ## Git
+Based on git cheat sheet from Atlassian and Rebellab.
 
 ### Observe your Repository
 List new, deleted or modified files, not yet committed:  
