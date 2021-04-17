@@ -28,7 +28,7 @@ Back to [Index](#index)
 ## Docker
 
 ### Network
-List networks in docker:
+List networks in docker:  
     `$ docker network ls`  
 Inspect which containers that are connected to a network in docker:  
     `$ docker inspect <name of docker network>`  
