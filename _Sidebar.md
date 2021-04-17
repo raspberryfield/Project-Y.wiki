@@ -8,4 +8,6 @@ All about Business Intelligence (BI)
     3.1 [Markdown](ides-and-tools#markdown)  
     3.2 [Git](ides-and-tools#git)  
     3.3 [YAML](ides-and-tools#yaml)
+4. [[Cheat Sheets]]
+    4.1 [Linux]
 
