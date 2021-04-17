@@ -6,6 +6,7 @@
 - [Why use Nginx in Project-Z?](#why-use-nginx-in-project-z)
     - [DNS Name to IP address](#dns-name-to-ip-address)
     - [Reverse Proxy](#reverse-proxy)
+- [Nginx in Project-Z](#nginx-in-project-z)
 
 ## Introduction to Nginx
 Nginx, pronounced “engine-ex”, is an open source web server that also can be used as a reversed proxy.  (The Nginx container used in Project-Z provides example of both these cases.)  
@@ -73,6 +74,18 @@ Another docker container is running the pgAdmin image. This is the upstream serv
     }
     ...
 
-All set! Now, when a client (e.g. a browser) requests a reply from **pgadmin.local**, Nginx will redirect the request to the pgAdmin server (container) and proxy the reply back to the client. The client will think that it is actually talking to the pgAdmin server directly. Magic! =) 
+All set! Now, when a client (e.g. a browser) requests a reply from **pgadmin.local**, Nginx will redirect the request to the pgAdmin server (container) and proxy the reply back to the client. The client will think that it is actually talking to the pgAdmin server directly. Magic! =)  
 
 Back to [Index](#index)
+
+## Nginx in Project-Z
+Nginx runs in a Docker container in every ‘suite’ (collection of software) that you can start inside Project-Z.  
+
+You must build the Nginx Docker image locally (don’t miss the dot):  
+`$ docker build -t z-nginx .`
+*/Project-Z/Docker/Z-Nginx*
+
+Now you can run the prepared nginx web server image z-nginx:  
+`$ docker run -p 80:80 z-nginx`  
+
+Back to [Index](#index)  
