@@ -4,8 +4,8 @@
 
 - [Introduction to Nginx](#introduction-to-nginx)  
 - [Why use Nginx in Project-Z?](#why-use-nginx-in-project-z)
-- [DNS Name to IP address](#dns-name-to-ip-address)
-- [Reverse Proxy](#reverse-proxy)
+    - [DNS Name to IP address](#dns-name-to-ip-address)
+    - [Reverse Proxy](#reverse-proxy)
 
 ## Introduction to Nginx
 Nginx, pronounced “engine-ex”, is an open source web server that also can be used as a reversed proxy.  (The Nginx container used in Project-Z provides example of both these cases.)  
