@@ -4,6 +4,9 @@
 - [Linux Command Line](#linux-command-line)
     - [Bash shortcuts](#bash-shortcuts)  
 - [Git](#git)
+    - [Observe your Repository](#observe-your-repository)
+- [Docker]
+    - [Network](#network)
 
 ## Linux Command Line
 
@@ -21,3 +24,13 @@ List new, deleted or modified files, not yet committed:
     `$ git status`
   
 Back to [Index](#index)  
+
+## Docker
+
+### Network
+List networks in docker:
+    `$ docker network ls`  
+Inspect which containers that are connected to a network in docker:  
+    `$ docker inspect <name of docker network>`  
+
+Back to [Index](#index) 
