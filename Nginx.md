@@ -3,7 +3,7 @@
 ## Index
 
 - [Introduction to Nginx](#introduction-to-nginx)  
-- [Why use Nginx in Project-Z?](#why-use-nginx-in-project-z?)
+- [Why use Nginx in Project-Z?](#why-use-nginx-in-project-z)
 - [DNS Name to IP address](#dns-name-to-ip-address)
 - [Reverse Proxy](#reverse-proxy)
 
@@ -49,19 +49,19 @@ Nginx uses something called a server block. When you configure a server block in
 
 Expanding our example on pgadmin 127.0.0.3, we can create a server block in Nginx that corresponds to 127.0.0.3:  
 
-`...  
-server {  
-    listen 80;  
-    server_name pgadmin.local 127.0.0.3;  
-}  
-...`  
+    ...  
+    server {  
+        listen 80;  
+        server_name pgadmin.local 127.0.0.3;  
+    }  
+    ...  
 
 That means that Nginx will create a virtual host for us that listens to 127.0.0.3:80. Now, the browser can get a reply on pgadmin.local from Nginx on 127.0.0.3:80, but we won’t be served any content yet. We want this end point to actually serve content from the server that runs **pgAdmin**.   
 
 Another docker container is running the pgAdmin image. This is the upstream server in our case. The docker containers in the same network can talk to each other via the service name (the service name works as a DNS name inside docker). With this configuration, nginx will work as a reverse proxy for the pgAdmin container:  
 
-`...
-upstream pgadmin {
+    ...
+    upstream pgadmin {
         server z-pgadmin:80;
     }
     server {
@@ -71,7 +71,7 @@ upstream pgadmin {
             proxy_pass http://pgadmin;
         }
     }
-...`
+    ...
 
 All set! Now, when a client (e.g. a browser) requests a reply from **pgadmin.local**, Nginx will redirect the request to the pgAdmin server (container) and proxy the reply back to the client. The client will think that it is actually talking to the pgAdmin server directly. Magic! =) 
 
