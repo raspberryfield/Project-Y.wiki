@@ -11,6 +11,8 @@
 Cancel/stop program:  
     `$ Ctrl+c`
 
+Back to [Index](#index) 
+
 ## Git
 Based on git cheat sheet from Atlassian and Rebellab.
 
