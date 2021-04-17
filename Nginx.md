@@ -82,7 +82,7 @@ Back to [Index](#index)
 Nginx runs in a Docker container in every ‘suite’ (collection of software) that you can start inside Project-Z.  
 
 You must build the Nginx Docker image locally (don’t miss the dot):  
-`$ docker build -t z-nginx .`
+`$ docker build -t z-nginx .`  
 */Project-Z/Docker/Z-Nginx*
 
 Now you can run the prepared nginx web server image z-nginx:  
