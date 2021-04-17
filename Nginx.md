@@ -7,6 +7,7 @@
     - [DNS Name to IP address](#dns-name-to-ip-address)
     - [Reverse Proxy](#reverse-proxy)
 - [Nginx in Project-Z](#nginx-in-project-z)
+- [Resolver](#resolver)
 
 ## Introduction to Nginx
 Nginx, pronounced “engine-ex”, is an open source web server that also can be used as a reversed proxy.  (The Nginx container used in Project-Z provides example of both these cases.)  
@@ -87,5 +88,34 @@ You must build the Nginx Docker image locally (don’t miss the dot):
 
 Now you can run the prepared nginx web server image z-nginx:  
 `$ docker run -p 80:80 z-nginx`  
+
+Back to [Index](#index)  
+
+## Resolver  
+Project-Z contains of several docker images. Sooner or later one of them will crash and you need to restart it. Regarding this, there is an inconvenient ‘issue’ that can occur in nginx when using it as a reverse proxy. If Nginx restarts and can’t reach an upstream server, it will crash! You can read more about it here: [https://ilhicas.com/2018/04/15/Nginx-Upstream-Unavalailble-Docker.html](https://ilhicas.com/2018/04/15/Nginx-Upstream-Unavalailble-Docker.html) [2021-04-17].  
+
+This can be solved by adding a resolver setting. With the resolver setting, Nginx will try to resolve the DNS name of the upstream server before it connects to it. If the name can’t be resolved, Nginx won’t try to connect.  
+
+    server {
+        listen 80;
+        server_name pgadmin.local 127.0.0.3;
+
+        location / {
+            #127.0.0.11 internal Docker DNS.
+            resolver 127.0.0.11 valid=10s ipv6=off;
+            #resolver_timeout 5s;
+            set $pgadmin "z-pgadmin:80";
+            proxy_pass http://$pgadmin;
+            proxy_http_version 1.1;
+            proxy_set_header Host    $host;
+            proxy_set_header X-Real-IP    $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Proto    $scheme;
+        }
+    }
+
+> Note. You don’t need to use an upstream setting when using the resolver setting.
+
+The resolver we are using here is the embedded DNS server in Docker network. It is always available on static IP 127.0.0.11. But this DNS server is only present in user defined networks. The default networks in Docker does not include it.  
 
 Back to [Index](#index)  
