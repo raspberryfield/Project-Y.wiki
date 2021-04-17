@@ -88,4 +88,6 @@ You must build the Nginx Docker image locally (don’t miss the dot):
 Now you can run the prepared nginx web server image z-nginx:  
 `$ docker run -p 80:80 z-nginx`  
 
+Go to *localhost* or *127.0.0.1* in your web browser and you should see the default web welcome page from the Nginx server.  
+
 Back to [Index](#index)  
