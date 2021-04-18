@@ -14,6 +14,11 @@
 Cancel/stop program:  
     `$ Ctrl+c`
 
+### Directories and Files  
+- `$ ls ` List files (`$ ls [-option]` e.g. `$ ls -al`)  
+    - `-a` List all files, including **hidden**.
+    - `-l` Long list (permission info etc.)
+
 Back to [Index](#index) 
 
 ## Git
