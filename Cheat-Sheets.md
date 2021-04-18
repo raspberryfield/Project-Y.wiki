@@ -21,6 +21,8 @@ Cancel/stop program:
     - `-l` Long list (permission info etc.)  
 - `$ chown --help` About *chown*, change owner and/or group of file(s).  
     - `$ chown [OPTION] USER[:GROUP] FILE(s)`  
+- `$ chmod --help` Change mode (permission) of file(s).  
+    - `$ chmod +w <file>` e.g. `$chmod +w my-file.md` makes *my-file.md* **writeable**.  
 
 Back to [Index](#index) 
 
