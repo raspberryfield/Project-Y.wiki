@@ -3,6 +3,7 @@
 ## Index
 - [Linux Command Line](#linux-command-line)
     - [Bash shortcuts](#bash-shortcuts)  
+    - [Directories and Files](#directories-and-files)  
 - [Git](#git)
     - [Observe your Repository](#observe-your-repository)
 - [Docker](#docker)
