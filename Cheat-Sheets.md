@@ -17,7 +17,9 @@ Cancel/stop program:
 ### Directories and Files  
 - `$ ls ` List files (`$ ls [-option]` e.g. `$ ls -al`)  
     - `-a` List all files, including **hidden**.
-    - `-l` Long list (permission info etc.)
+    - `-l` Long list (permission info etc.)  
+- `$ chown --help` About *chown*, change owner and/or group of file(s).  
+    - `$ chown [OPTION] USER[:GROUP] FILE(s)`  
 
 Back to [Index](#index) 
 
