@@ -16,5 +16,5 @@ After the installation of Docker, I strongly recommend you to look at the option
 
 For your convenience, you should make the proper configuration so you don’t need to type `sudo` for every docker command.  
 
-B
+Back to [Index](#index)
 

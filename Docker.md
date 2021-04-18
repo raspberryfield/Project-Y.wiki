@@ -2,7 +2,8 @@
 
 ## Index
 
-* [Introduction to Docker](#introduction-to-docker)
+* [Introduction to Docker](#introduction-to-docker)  
+* [Installation of Docker](#installation-of-docker)
 
 ## Introduction to Docker
 
@@ -25,5 +26,25 @@ These are a few the scenarios where I find Docker VERY useful:
 - I’m developing software that has dependencies to other types of software. The dependent software can be run in docker, which makes it possible for full local development and testing (the example above).
 - I want to try out software in a secure environment so I don’t mess things up on my local computer (local host).
 - I want to easily move or deploy my software on different platforms, then I make a docker image of my program so that is possible (containerized software).
+
+Back to [Index](#index)  
+
+## Installation of Docker
+
+Follow the official installation guide from Docker:  
+[https://docs.docker.com/engine/install/](https://docs.docker.com/engine/install/)  
+
+Link to installation on ubuntu:  
+[https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
+
+Verify the installation by running the **hello-world** image:  
+    `$ sudo docker run hello-world`
+
+If you get the message *‘Hello from Docker!’* in your terminal, you are ready to go!
+
+After the installation of Docker, I strongly recommend you to look at the optional post-installation tips from Docker:  
+[https://docs.docker.com/engine/install/linux-postinstall/](#https://docs.docker.com/engine/install/linux-postinstall/)  
+
+For your convenience, you should make the proper configuration so you don’t need to type `sudo` for every docker command.  
 
 Back to [Index](#index)
