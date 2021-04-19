@@ -67,4 +67,7 @@ The official Docker ubuntu images contain no software. Let’s say we want to us
     ENTRYPOINT ["/bin/sh"]  
 *Example of creating an ubuntu image with only the ping program installed.*  
 
+How to build the 'z-ubuntu' image. (Build from same location as the *Dockerfile*):  
+    `$ docker build -t z-ubuntu .`  
+
 Back to [Index](#index)  
