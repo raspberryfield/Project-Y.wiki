@@ -3,7 +3,8 @@
 ## Index
 
 * [Introduction to Docker](#introduction-to-docker)  
-* [Installation of Docker](#installation-of-docker)
+* [Installation of Docker](#installation-of-docker)  
+* [Working with Docker Containers](#working-with-docker-containers)
 
 ## Introduction to Docker
 
@@ -47,4 +48,23 @@ After the installation of Docker, I strongly recommend you to look at the option
 
 For your convenience, you should make the proper configuration so you don’t need to type `sudo` for every docker command.  
 
-Back to [Index](#index)
+Back to [Index](#index)  
+
+## Working with Docker Containers
+Because Docker is a virtualization platform, it might be tempting to treat the containers just like individual virtual machines (VM). If you want to make changes to software running in a VM, you’ll open a remote session and start the configuration. This is a way of working that you should **NOT** practice in Docker.
+
+Docker has the idea that every container should be as minimalized as possible. It is also important that it should behave exactly the same for each start. You’ll accomplish this by configuring the image itself, not by treating it as a server (even if that is fully possible).
+The technique is to expand an image with your configuration and rename it, then you’ll have created a new image to use. This is called that the Docker images are built up of layers of configurations.  
+
+If you look in the Docker directory, there is a directory for each customized image used in this project. They have the prefix ‘z-’. 
+
+Here is one example from this project:  
+The official Docker ubuntu images contain no software. Let’s say we want to use the ping program in our image. Instead of connecting to the image and install **ping** via **apt**, we’ll create a new image and install ping in that image during the creation (build process). The build script the create a new image is saved in a file called *Dockerfile*:
+
+    FROM ubuntu
+    RUN apt-get update
+    RUN apt-get install -y iputils-ping
+    ENTRYPOINT ["/bin/sh"]  
+*Example of creating an ubuntu image with only the ping program installed.*  
+
+Back to [Index](#index)  
