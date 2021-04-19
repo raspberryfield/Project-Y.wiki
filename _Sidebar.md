@@ -5,6 +5,7 @@ All about Business Intelligence (BI)
 2. [[Docker]]  
     2.1 [Introduction to Docker](Docker#introduction-to-docker)  
     2.2 [Installation of Docker](Docker#installation-of-docker)
+    2.3 [Working with Docker containers](Docker#working-with-docker-containers)
 3. [[Nginx]]  
     3.1 [Introduction to Nginx](Nginx#introduction-to-nginx)  
     3.2 [Why use Nginx in Project-Z?](Nginx#why-use-nginx-in-project-z)  
