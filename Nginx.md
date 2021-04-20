@@ -7,7 +7,8 @@
     - [DNS Name to IP address](#dns-name-to-ip-address)
     - [Reverse Proxy](#reverse-proxy)
 - [Nginx in Project-Z](#nginx-in-project-z)
-- [Resolver](#resolver)
+- [Resolver](#resolver)  
+- [Static web content](#static-web-content)
 
 ## Introduction to Nginx
 Nginx, pronounced “engine-ex”, is an open source web server that also can be used as a reversed proxy.  (The Nginx container used in Project-Z provides example of both these cases.)  
@@ -121,3 +122,11 @@ This can be solved by adding a resolver setting. With the resolver setting, Ngin
 The resolver we are using here is the embedded DNS server in Docker network. It is always available on static IP 127.0.0.11. But this DNS server is only present in user defined networks. The default networks in Docker does not include it.  
 
 Back to [Index](#index)  
+
+## Static web content  
+With Nginx, it is easy to provide static web content. You can see how this is done in the *Dockerfile* for the z-nginx image.  
+
+Static html pages are moved to the right folder in the z-nginx image. The config file *nginx.conf* provides a server block on `127.0.0.2` to serve the content.  
+
+Back to [Index](#index)  
+
