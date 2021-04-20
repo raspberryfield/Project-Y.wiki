@@ -11,6 +11,7 @@ All about Business Intelligence (BI)
     3.2 [Why use Nginx in Project-Z?](Nginx#why-use-nginx-in-project-z)  
     3.3 [Nginx in Project-Z](Nginx#nginx-in-project-z)  
     3.4 [Resolver](Nginx#resolver)  
+    3.5 - [Static web content](Nginx#static-web-content) 
 3. [[IDEs and Tools]]  
     3.1 [Markdown](ides-and-tools#markdown)  
     3.2 [Git](ides-and-tools#git)  
