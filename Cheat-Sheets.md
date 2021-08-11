@@ -44,6 +44,8 @@ List all containers:
     `$ docker container ls --all`  
 Remove container by ID or Name:  
     `$ docker container rm [CONTAINER ID][CONTAINER NAME]`  
+Remove ALL containers:  
+    `docker rm -f $(docker ps -a -q)`  
 
 
 ### Network
