@@ -27,7 +27,7 @@ You can run it from terminal with this command:
 > Tip! Save all .appimage files in one directory, e.g. Apps.
 
 If you want the .appimage file to be integrated with your desktop, you need to manually create a desktop file in:
-```*~/.local/share/applications/*``` .
+```~/.local/share/applications/<your_desktop_file.desktop>``` :
 
     [Desktop Entry]
     Name=MarkText
