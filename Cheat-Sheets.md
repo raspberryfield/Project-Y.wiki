@@ -37,6 +37,15 @@ Back to [Index](#index)
 
 ## Docker
 
+### Container  
+List running containers:  
+    `$ docker container ls`  
+List all containers:  
+    `$ docker container ls --all`  
+Remove container by ID or Name:  
+    `$ docker container rm [CONTAINER ID][CONTAINER NAME]`  
+
+
 ### Network
 List networks in docker:  
     `$ docker network ls`  
