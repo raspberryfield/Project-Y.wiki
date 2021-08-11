@@ -45,8 +45,34 @@ List all containers:
 Remove container by ID or Name:  
     `$ docker container rm [CONTAINER ID][CONTAINER NAME]`  
 Remove ALL containers:  
-    `docker rm -f $(docker ps -a -q)`  
+    `$ docker rm -f $(docker ps -a -q)`  
 
+### Image  
+List images:  
+    `$ docker image ls`  
+Remove images by ID or Name:  
+    `$ docker image rm [IMAGE ID][NAME]`  
+Remove all images:  
+    `$ docker rmi -f $(docker images -a -q)`  
+> Note! Remove the containers before you remove the images.  
+
+### Volume  
+List volumes:  
+    `$ docker volume ls`  
+Remove volume:  
+    `$ docker volume rm <Volume Name>`  
+Remove ALL volumes:  
+    `$ docker volume rm $(docker volume ls -q)`  
+
+### Purge
+There are built in commands to purge, clean up, your docker instance.
+
+Clean up any resources — images, containers, volumes, and networks — that are dangling (not associated with a container):  
+    `$ docker system prune`  
+To additionally remove any stopped containers and all unused images (not just dangling images), add the -a flag to the command:  
+    `$ docker system prune -a`  
+
+Read more here: [https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes) [2021-08-11]. 
 
 ### Network
 List networks in docker:  
