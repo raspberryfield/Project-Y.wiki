@@ -97,7 +97,7 @@ psql is a CLI tool to interact with postgres instances. It is included in the po
 If you want to install **psql** without **postgres**, you can run this command:  
     `$ sudo apt-get install -y postgresql-client`  
 
-Get the version os psqL:  
+Get the version of psql:  
     `$ psql --version`  
 
 Back to [Index](#index)
