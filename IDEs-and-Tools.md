@@ -105,7 +105,7 @@ About WARNING Major version:
 WARNING: psql major version 12, server major version 14.
          Some psql features might not work.
 `  
-A warning like this is most likely that the latest version provided by e.g. your host apt, is not the same as the latest version provided by the official docker image.  
+A warning like this is most likely that the latest version provided by e.g. your host apt, is not the same as the latest version provided by the official docker image. Sticking to the latest version that are provided, a missmatch like this should be fine.  
 
 
 Back to [Index](#index)
