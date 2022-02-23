@@ -100,4 +100,12 @@ If you want to install **psql** without **postgres**, you can run this command:
 Get the version of psql:  
     `$ psql --version`  
 
+About WARNING Major version:  
+    `psql (12.9 (Ubuntu 12.9-0ubuntu0.20.04.1), server 14.2 (Debian 14.2-1.pgdg110+1))
+WARNING: psql major version 12, server major version 14.
+         Some psql features might not work.
+`  
+A warning like this is most likely that the latest version provided by e.g. you host, is not the same as the latest version provided by the official docker image.  
+
+
 Back to [Index](#index)
