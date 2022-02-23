@@ -12,10 +12,12 @@ All about Business Intelligence (BI)
     3.3 [Nginx in Project-Z](Nginx#nginx-in-project-z)  
     3.4 [Resolver](Nginx#resolver)  
     3.5 [Static web content](Nginx#static-web-content) 
-3. [[IDEs and Tools]]  
+3. [[IDEs and Tools]] 
+    3.1 [Apt](ides-and-tools#apt)  
     3.1 [Markdown](ides-and-tools#markdown)  
     3.2 [Git](ides-and-tools#git)  
     3.3 [YAML](ides-and-tools#yaml)
+    3.1 [psql](ides-and-tools#psql)  
 4. [[Cheat Sheets]]  
     4.1 [Linux Command Line](Cheat-Sheets#linux-command-line)  
     4.2 [Git](Cheat-Sheets#git)  
