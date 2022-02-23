@@ -7,13 +7,18 @@
     - [ReText](#retext)  
     - [Visual Studio Code](#visual-studio-code)
 - [Git](#git)
-- [YAML](#yaml)
+- [YAML](#yaml)  
+- [psql](#psql)  
 
 # Apt  
 Apt or *Advanced Packaging Tool* is a package manager software that are often preinstalled on linux distributions such as ubuntu or debian. Apt makes it easier to install upgrade and uninstall software on your linux distro.  
 
 Update apt (always use this command before install or upgrade so you have the latest package list):  
     `$ sudo apt-get update`  
+Install new versions of your packages:  
+    `$ sudo apt-get upgrade`  
+These commands are often chained together:  
+    `$ sudo apt-get update && apt-get upgrade`  
 
 ## Markdown
 
@@ -83,3 +88,16 @@ Usage:
     `$ yamllint <my-file.yml>`  
 
 Back to [Index](#index) 
+
+## psql  
+psql is a CLI tool to interact with postgres instances. It is included in the postgres installation:  
+    `$ sudo apt-get install postgresql postgresql-contrib`  
+(*postgresql-contrib*, provides some additional feaures).  
+
+If you want to install **psql** without **postgres**, you can run this command:  
+    `$ sudo apt-get install -y postgresql-client`  
+
+Get the version os psqL:  
+    `$ psql --version`  
+
+Back to [Index](#index)
