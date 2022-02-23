@@ -53,7 +53,11 @@ You can also edit markdown files in visual studio code, read more about it here:
 Back to [Index](#index)  
 
 ## Git  
-Git is the version handling program of this project. Git is by far the most popular version handling program. As a developer, git should be in your toolbox of known programs.  
+Git is the version handling program of this project. Git is by far the most popular version handling program. As a developer, git should be in your toolbox.  
+
+When working with git and GitHub, I recommend to use SSH key for authentication to GitHub. Read more here: [https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh).  
+
+SSH is an authentication method that UNIX based systems often uses.  
 
 Back to [Index](#index)  
 
