@@ -64,6 +64,8 @@ Remove volume:
     `$ docker volume rm <Volume Name>`  
 Remove ALL volumes:  
     `$ docker volume rm $(docker volume ls -q)`  
+If volume was create by docker-compose, you might need to explicity run the docker-compose down command for volumes:  
+    `$ docker-compose -f <compose_file.yaml> down --volumes`  
 
 ### Purge
 There are built in commands to purge, clean up, your docker instance.
