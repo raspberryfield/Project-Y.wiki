@@ -9,10 +9,11 @@
 - [Git](#git)
 - [YAML](#yaml)
 
-#Apt  
+# Apt  
 Apt or *Advanced Packaging Tool* is a package manager software that are often preinstalled on linux distributions such as ubuntu or debian. Apt makes it easier to install upgrade and uninstall software on your linux distro.  
 
-
+Update apt (always use this command before install or upgrade so you have the latest package list):  
+    `$ sudo apt-get update`  
 
 ## Markdown
 
