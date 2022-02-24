@@ -23,5 +23,5 @@ All about Business Intelligence (BI)
     4.2 [Git](Cheat-Sheets#git)  
     4.3 [Docker](Cheat-Sheets#docker)  
 5. [[Additional Documentation]]  
-    5.1 [Additional Documentation](Additional-Documentation#postgres)  
+    5.1 [Postgres](Additional-Documentation#postgres)  
 
