@@ -29,11 +29,12 @@ This postgres account can be used in two ways to interact with postgres.
 ### Connect to the postgres instance  
 
 #### Method 1. Switch to postgres account:  
+Switch to postgres user:  
     `$ sudo -i -u postgres`  
 This command lets you run a shell with root previligies for the postgres user. Use `exit` to exit the shell.  
 
 Use psql (postgres CLI) to interact with postgres:  
-    `$ psql`
+    `$ psql`  
 Use `\q` to exit psql.  
 
 #### Method 2. 
