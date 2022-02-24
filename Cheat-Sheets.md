@@ -23,7 +23,12 @@ Cancel/stop program:
     - `$ chown [OPTION] USER[:GROUP] FILE(s)`  
 - `$ chmod --help` Change mode (permission) of file(s).  
     - `$ chmod +w <file>` e.g. `$chmod +w my-file.md` makes *my-file.md* **writeable**.  
-    - `$ chmod -w <file>` e.g. `$chmod -w my-file.md` makes *my-file.md* **un-writeable**. 
+    - `$ chmod -w <file>` e.g. `$chmod -w my-file.md` makes *my-file.md* **un-writeable**.  
+
+### Desktop  
+Open terminal:  
+    `Ctrl+Alt+T`  
+
 Back to [Index](#index) 
 
 ## Git
@@ -36,6 +41,11 @@ List new, deleted or modified files, not yet committed:
 Back to [Index](#index)  
 
 ## Docker
+
+### Status  
+Show status running containers (same as *docker container ls*):  
+    `$ docker ps`  
+ps - process status.  
 
 ### Container  
 List running containers:  
@@ -64,6 +74,8 @@ Remove volume:
     `$ docker volume rm <Volume Name>`  
 Remove ALL volumes:  
     `$ docker volume rm $(docker volume ls -q)`  
+If volume was create by docker-compose, you might need to explicity run the docker-compose down command for volumes:  
+    `$ docker-compose -f <compose_file.yaml> down --volumes`  
 
 ### Purge
 There are built in commands to purge, clean up, your docker instance.
