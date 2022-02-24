@@ -72,6 +72,9 @@ Install ReText with the following command:
 You can also edit markdown files in visual studio code, read more about it here:  
 [https://code.visualstudio.com/docs/languages/markdown](https://code.visualstudio.com/docs/languages/markdown)  
 
+Previw markdown:  
+    `Ctrl+Shift+v`  
+
 Back to [Index](#index)  
 
 ## Git  
