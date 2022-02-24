@@ -1,6 +1,7 @@
 # IDEs and Tools
 
 ## Index
+- [Visual Studio Code](#visual-studio-code)  
 - [Apt](#Apt)  
 - [Markdown](#markdown)
     - [MarkText](#marktext)  
@@ -9,6 +10,10 @@
 - [Git](#git)
 - [YAML](#yaml)  
 - [psql](#psql)  
+
+# Visual Studio Code  
+General IDE for several programming languages.  
+Download: [https://code.visualstudio.com/docs/setup/linux](#https://code.visualstudio.com/docs/setup/linux)  
 
 # Apt  
 Apt or *Advanced Packaging Tool* is a package manager software that are often preinstalled on linux distributions such as ubuntu or debian. Apt makes it easier to install upgrade and uninstall software on your linux distro.  
