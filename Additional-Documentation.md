@@ -1,0 +1,40 @@
+# Additional Documentation  
+Information not directly related to Project-Z is kept in this section. Example of such information can be e.g. how to install software directly on your desktop. The whole idea with Project-Z is that we want to avoid this. But in the making of all these cooperative images, and also troubleshooting, it has often been necessarily to install, run and troubleshoot software locally with no container. Many notes from these processes are kept here. It is fairly common to work like this. Containers are very good but they also adds a layer of abstractions and many times I've found myself thinking "is this error do to the software itself, or related to the fact that I'm running it in a containerized environment? hm....".  
+
+## Index
+- [Postgres](#postgres)  
+
+## Postgres  
+Main database for this project.  
+
+Install postgres:  
+    `$ sudo apt update`  
+    `$ sudo apt-get install postgres postgresql-contrib`  
+(*postgresql-contrib* has some additional features.)  
+
+Get details about installed package:  
+    `$ apt show postgresql`  
+
+List services:  
+    `$ service --status-all`  
+If **postgres** is in the list, it is installed. **[+]** means that the service is running.
+
+About the *postgres* account:  
+> "Upon installation, Postgres is set up to use peer authentication, meaning that it associates Postgres roles with a matching Unix/Linux system account. If a role exists within Postgres, a Unix/Linux username with the same name is able to sign in as that role. The installation procedure created a user account called postgres that is associated with the default Postgres role."  
+
+ref. [https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20-04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20-04)  
+
+This postgres account can be used in two ways to interact with postgres.  
+
+### Connect to the postgres instance  
+
+#### Method 1. Switch to postgres account:  
+    `$ sudo -i -u postgres`  
+This command lets you run a shell with root previligies for the postgres user. Use `exit` to exit the shell.  
+
+Use psql (postgres CLI) to interact with postgres:  
+    `$ psql`
+Use `\q` to exit psql.  
+
+#### Method 2. 
+
