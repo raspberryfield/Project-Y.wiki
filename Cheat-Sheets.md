@@ -23,7 +23,12 @@ Cancel/stop program:
     - `$ chown [OPTION] USER[:GROUP] FILE(s)`  
 - `$ chmod --help` Change mode (permission) of file(s).  
     - `$ chmod +w <file>` e.g. `$chmod +w my-file.md` makes *my-file.md* **writeable**.  
-    - `$ chmod -w <file>` e.g. `$chmod -w my-file.md` makes *my-file.md* **un-writeable**. 
+    - `$ chmod -w <file>` e.g. `$chmod -w my-file.md` makes *my-file.md* **un-writeable**.  
+
+### Desktop  
+Open terminal:  
+    `Ctrl+Alt+T`  
+
 Back to [Index](#index) 
 
 ## Git
