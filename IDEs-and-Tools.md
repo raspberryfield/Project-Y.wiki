@@ -20,6 +20,11 @@ Install new versions of your packages:
 These commands are often chained together:  
     `$ sudo apt-get update && apt-get upgrade`  
 
+Working with single package:  
+    `apt-get install --only-upgrade <packagename>` - This will upgrade only that single package, and only if it is installed.  
+To install the package if it doesn't exist, or upgrade it if it does, you may leave out `--only-upgrade`.  
+
+
 ## Markdown
 
 Documentation on GitHub are written in markdown (.md file extension indicates markdown files). I'm using the following editors:
