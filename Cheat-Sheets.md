@@ -24,6 +24,8 @@ Cancel/stop program:
 - `$ chmod --help` Change mode (permission) of file(s).  
     - `$ chmod +w <file>` e.g. `$chmod +w my-file.md` makes *my-file.md* **writeable**.  
     - `$ chmod -w <file>` e.g. `$chmod -w my-file.md` makes *my-file.md* **un-writeable**.  
+- `$ mv --help` About how to move files and folders.  
+    - `$ mv source/path/file dest/path/file` e.g. `$ mv my_file.txt Desktop/` move file *my_file.txt* in current working directory to the **Desktop** folder.  
 
 ### Desktop  
 Open terminal:  
