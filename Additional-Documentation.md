@@ -7,6 +7,8 @@ Information not directly related to Project-Z is kept in this section. Example o
 ## Postgres  
 Main database for this project.  
 
+
+### Installation  
 Install postgres:  
     `$ sudo apt update`  
     `$ sudo apt-get install postgres postgresql-contrib`  
@@ -37,5 +39,44 @@ Use psql (postgres CLI) to interact with postgres:
     `$ psql`  
 Use `\q` to exit psql.  
 
-#### Method 2. 
+#### Method 2. Use psql directly  
+Open a postgres prompt with psql from your current account:  
+    `$ sudo -u postgres psql`  
+Use `\q` to exit psql.  
+
+### Sample Data
+A database is nothing without data. Here are some pointers how to populate a postgres database.  
+
+#### Manually Create Data
+**#** means that you are using a PostgreSQL interactive terminal with psql, (described in the connect section).  
+
+Create a database 'my_db':  
+    `# CREATE DATABASE my_db;`  
+
+Connect to newly created db:  
+    `# \c my_db;`  
+
+Create a table:  
+```
+CREATE TABLE names (
+	id serial PRIMARY KEY,
+	name VARCHAR (255)
+);
+```  
+Insert values:  
+```
+INSERT INTO names (name)
+VALUES
+    ('Fred')
+    ,('Anna')
+    ,('Maria')
+    ,('Mishka')
+;
+```  
+See Inserted values:  
+    `# SELECT * FROM names;`  
+
+If you want to delete the dabase (drop in db language):  
+    `# DROP DATABASE my_db;`  
+
 
