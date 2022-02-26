@@ -59,6 +59,8 @@ List running containers:
     `$ docker container ls`  
 List all containers:  
     `$ docker container ls --all`  
+Start/Stop container:  
+    `$ docker [start][stop] [CONTAINER ID][CONTAINER NAME]`  
 Remove container by ID or Name:  
     `$ docker container rm [CONTAINER ID][CONTAINER NAME]`  
 Remove ALL containers:  
