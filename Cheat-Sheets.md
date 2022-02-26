@@ -13,7 +13,9 @@
 
 ### Bash Shortcuts
 Cancel/stop program:  
-    `$ Ctrl+c`
+    `$ Ctrl+c`  
+Wonder how a command works? use **help**:  
+    `$ help **set**` - echos usages about **set**  
 
 ### Directories and Files  
 - `$ ls ` List files (`$ ls [-option]` e.g. `$ ls -al`)  
