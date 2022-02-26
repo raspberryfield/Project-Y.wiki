@@ -107,4 +107,6 @@ Now it is possible to read data into the newly created db:
 
 > Tip! If you have a data dump that is created as an sql file with *.sql** extsnion, you can use the **psql** client instead of **pg_restore**.  
 
+> The **dvdrental.tar** file is from: [https://www.postgresqltutorial.com/postgresql-sample-database/](https://www.postgresqltutorial.com/postgresql-sample-database/). The file is included in Project-Z in the Z-Postgres folder.  
+
 #### Create a Backup File  
