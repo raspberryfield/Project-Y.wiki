@@ -48,8 +48,11 @@ Back to [Index](#index)
 
 ### Status  
 Show status running containers (same as *docker container ls*):  
-    `$ docker ps`  
-ps - process status.  
+    `$ docker ps` ps - process status.  
+Show status all containers:  
+    `$ docker ps --all`  
+Stop container:  
+    `$ docker stop [name conatiner]`    
 
 ### Container  
 List running containers:  
