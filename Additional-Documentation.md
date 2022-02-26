@@ -37,6 +37,8 @@ Switch to postgres user:
     `$ sudo -i -u postgres`  
 This command lets you run a shell with root previligies for the postgres user. Use `exit` to exit the shell. You can use the command `$ whoami` to see which user you are actually using.  
 
+> Note! The user *postgres* is a special *locked* user. You cannot use it to log in or e.g. write permission outside its default paths. Good advice is to leave this account "as is".  
+
 Use psql (postgres CLI) to interact with postgres:  
     `$ psql`  
 Use `# \q` to exit psql.  
@@ -105,8 +107,27 @@ Now it is possible to read data into the newly created db:
     `$ pg_restore -d newdb dvdrental.tar`  
 *pg_restore* is the client is use here. -d [db name] means connect directly to the database.  
 
-> Tip! If you have a data dump that is created as an sql file with *.sql** extsnion, you can use the **psql** client instead of **pg_restore**.  
+> Note! If you have a data dump that is created as an sql file with *.sql** extension, you must use the **psql** client instead of **pg_restore**:  
+> `$ psql newdb < newdb_bak.sql` 
+> And if the sql script has a create and connect to database statement in it, it will create that database and not the one you specified in the psql command (in such a case it does not matter wich db you are using in the psql command).  
 
 > The **dvdrental.tar** file is from: [https://www.postgresqltutorial.com/postgresql-sample-database/](https://www.postgresqltutorial.com/postgresql-sample-database/). The file is included in Project-Z in the Z-Postgres folder.  
 
 #### Create a Backup File  
+Use the **pq_dump** client to create a backup sql script file:  
+    `$ pg_dump --create newdb > newdb_bak.sql`  
+Without the **---create** flag, the default script does not create the database itself, it is often convenient to have it included.  
+
+Exit the *postgres shell*:  
+    `$ exit`  
+
+If you are unsure were the script was created, you can use find:  
+    `$ sudo find / -name newdb_bak.sql`  
+
+Move the file to a more convenient folder:  
+    `sudo mv /var/lib/postgresql/newdb_bak.sql /home/fred/Documents/`  
+
+Use an editor of your choice to look at the file and get a feeling about how it works.  
+
+Back to [Index](#index) 
+
