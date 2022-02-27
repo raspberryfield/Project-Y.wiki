@@ -13,7 +13,9 @@
 
 ### Bash Shortcuts
 Cancel/stop program:  
-    `$ Ctrl+c`
+    `$ Ctrl+c`  
+Wonder how a command works? use **help**:  
+    `$ help set` - echos usages about **set**  
 
 ### Directories and Files  
 - `$ ls ` List files (`$ ls [-option]` e.g. `$ ls -al`)  
@@ -46,14 +48,19 @@ Back to [Index](#index)
 
 ### Status  
 Show status running containers (same as *docker container ls*):  
-    `$ docker ps`  
-ps - process status.  
+    `$ docker ps` ps - process status.  
+Show status all containers:  
+    `$ docker ps --all`  
+Stop container:  
+    `$ docker stop [name conatiner]`    
 
 ### Container  
 List running containers:  
     `$ docker container ls`  
 List all containers:  
     `$ docker container ls --all`  
+Start/Stop container:  
+    `$ docker [start][stop] [CONTAINER ID][CONTAINER NAME]`  
 Remove container by ID or Name:  
     `$ docker container rm [CONTAINER ID][CONTAINER NAME]`  
 Remove ALL containers:  
@@ -62,6 +69,7 @@ Remove ALL containers:
 ### Image  
 List images:  
     `$ docker image ls`  
+    `$ docker image ls --all`     
     `$ docker images`  
 Remove images by ID or Name:  
     `$ docker image rm [IMAGE ID][NAME]`  
