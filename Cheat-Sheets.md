@@ -69,7 +69,8 @@ Remove ALL containers:
 ### Image  
 List images:  
     `$ docker image ls`  
-    `$ docker images`  
+    `$ docker image ls --all`     
+    `$ docker images` 
 Remove images by ID or Name:  
     `$ docker image rm [IMAGE ID][NAME]`  
 Remove all images:  
