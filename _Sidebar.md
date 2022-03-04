@@ -20,9 +20,10 @@ All about Business Intelligence (BI)
     3.3 [YAML](ides-and-tools#yaml)  
     3.1 [psql](ides-and-tools#psql)  
 4. [[Cheat Sheets]]  
-    4.1 [Linux Command Line](Cheat-Sheets#linux-command-line)  
-    4.2 [Git](Cheat-Sheets#git)  
-    4.3 [Docker](Cheat-Sheets#docker)  
+    1. [Linux Command Line](Cheat-Sheets#linux-command-line)  
+    1. [Git](Cheat-Sheets#git)  
+    1. [Docker](Cheat-Sheets#docker)  
+    1. [Docker Compose](Cheat-Sheets#docker-compose)
 5. [[Additional Documentation]]  
     1. [Postgres](Additional-Documentation#postgres)  
 
