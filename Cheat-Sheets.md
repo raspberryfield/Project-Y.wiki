@@ -8,7 +8,7 @@
     - [Observe your Repository](#observe-your-repository)
 - [Docker](#docker)
     - [Network](#network)  
-- [Docker](#docker-compose)  
+- [Docker Compose](#docker-compose)  
 
 ## Linux Command Line
 
