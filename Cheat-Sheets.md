@@ -105,3 +105,11 @@ Inspect which containers that are connected to a network in docker:
     `$ docker inspect <name of docker network>`  
 
 Back to [Index](#index) 
+
+## Docker Compose
+
+### Status  
+Get version:  
+    `$ docker-compose --version`  
+
+Back to [Index](#index) 
