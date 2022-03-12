@@ -50,6 +50,32 @@ For your convenience, you should make the proper configuration so you don’t ne
 
 Back to [Index](#index)  
 
+## Upgrade Docker  
+Get the version of Docker engine:  
+    `$ docker --version`  
+See latest avilable version: [https://docs.docker.com/engine/release-notes/](https://docs.docker.com/engine/release-notes/).  
+
+Upgrade Docker:  
+    `$ sudo apt-get update`  
+> This only works if you installed Docker as recommended, with the repository method: [https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository). )  
+
+### Upgrade Docker-Compose  
+Docker compose is installed separately as its own executable binary. Docker Compose is a tool to target multiple container commands in Docker.  
+
+Get current version of docker-compose:  
+    `$ docker-compose --version`  
+See latest version of docker-compose: [https://docs.docker.com/compose/release-notes/](https://docs.docker.com/compose/release-notes/).  
+
+> Note! Read this document first about major changes between the version: [https://docs.docker.com/compose/install/#install-compose-on-linux-systems](https://docs.docker.com/compose/install/#install-compose-on-linux-systems).  
+
+Upgrade/Reinstall Docker-Compose (replace the version number in the URL with the one you target):  
+    `$ sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`  
+Allow binary to be executable:  
+    `$ sudo chmod +x /usr/local/bin/docker-compose`  
+> Note! check PATH or create symbiloc link of **docker-compose** command is not working:  
+> `$ sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose`.  
+
+
 ## Working with Docker Containers
 Because Docker is a virtualization platform, it might be tempting to treat the containers just like individual virtual machines (VM). If you want to make changes to software running in a VM, you’ll open a remote session and start the configuration. This is a way of working that you should **NOT** practice in Docker.
 
