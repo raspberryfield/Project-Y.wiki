@@ -5,7 +5,8 @@ All about Business Intelligence (BI)
 2. [[Docker]]  
     2.1 [Introduction to Docker](Docker#introduction-to-docker)  
     2.2 [Installation of Docker](Docker#installation-of-docker)  
-    2.3 [Working with Docker containers](Docker#working-with-docker-containers)
+    2.3 [Working with Docker containers](Docker#working-with-docker-containers)  
+2. [[Installation]]
 3. [[Nginx]]  
     3.1 [Introduction to Nginx](Nginx#introduction-to-nginx)  
     3.2 [Why use Nginx in Project-Z?](Nginx#why-use-nginx-in-project-z)  
@@ -19,9 +20,10 @@ All about Business Intelligence (BI)
     3.3 [YAML](ides-and-tools#yaml)  
     3.1 [psql](ides-and-tools#psql)  
 4. [[Cheat Sheets]]  
-    4.1 [Linux Command Line](Cheat-Sheets#linux-command-line)  
-    4.2 [Git](Cheat-Sheets#git)  
-    4.3 [Docker](Cheat-Sheets#docker)  
+    1. [Linux Command Line](Cheat-Sheets#linux-command-line)  
+    1. [Git](Cheat-Sheets#git)  
+    1. [Docker](Cheat-Sheets#docker)  
+    1. [Docker Compose](Cheat-Sheets#docker-compose)
 5. [[Additional Documentation]]  
     1. [Postgres](Additional-Documentation#postgres)  
 
