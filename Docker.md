@@ -50,6 +50,13 @@ For your convenience, you should make the proper configuration so you don’t ne
 
 Back to [Index](#index)  
 
+## Other Settings  
+On MacOS, docker might per default use a very low setting for memory. Check of much memory is allocated for docker with this command via a docker image:  
+    `$ docker run --rm "debian:buster-slim" bash -c 'numfmt --to iec $(echo $(($(getconf _PHYS_PAGES) * $(getconf PAGE_SIZE))))'`  
+Follow this link to find out how to change memory setting (use atleats 8GB): [https://docs.docker.com/desktop/mac/](https://docs.docker.com/desktop/mac/).  
+> Note! For Linux users, Docker will automatically be able to use all memory of the host.  
+
+
 ## Upgrade Docker  
 Get the version of Docker engine:  
     `$ docker --version`  
