@@ -3,6 +3,7 @@ Information not directly related to Project-Z is kept in this section. Example o
 
 ## Index
 - [Postgres](#postgres)  
+- [MySQL](#mysql)  
 
 ## Postgres  
 Main database for this project.  
@@ -131,3 +132,13 @@ Use an editor of your choice to look at the file and get a feeling about how it 
 
 Back to [Index](#index) 
 
+## MySQL  
+Main database to act as a source system.  
+
+### Useful commands  
+List all DBs:  
+    `show databases;`  
+Switch db:  
+    `use <name of db>;`  
+List tables:  
+    `show tables;`  

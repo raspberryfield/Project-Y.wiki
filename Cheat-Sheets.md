@@ -105,6 +105,12 @@ List networks in docker:
 Inspect which containers that are connected to a network in docker:  
     `$ docker inspect <name of docker network>`  
 
+Create network:  
+    `$ docker network create -d bridge <name of network e.g. y-net >`  
+
+Inspect network of container by name:  
+    `$ docker inspect <container name> -f "{{json .NetworkSettings.Networks }}"`  
+
 Back to [Index](#index) 
 
 ## Docker Compose
