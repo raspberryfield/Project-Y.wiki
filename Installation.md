@@ -24,11 +24,14 @@ Read the *Prerequisites* before you continue.
 1. Install **Docker**.  
 1. Clone or Download the git repo **Project-Z**.  
 1. Run the script *./create-docker-env.sh* in the **/Docker/Env** folder, to create your credentials used in the different images.  
-1. Add this information to the file **etc/hosts**:  
+1. Add this information to the file **/etc/hosts**:  
 ```
-# The following lines are for project-Z
+# The following lines are for project-Y
 127.0.0.2	static.local staticwebpageexample.local
 127.0.0.3	pgadmin pgadmin.local
+127.0.0.4	superset superset.local
+127.0.0.5	adminer adminer.local
+
 ```  
 1. Run the build script located in the **Docker** folder: `$ ./build-project-z-images.sh`.  
 1. Run Docker Compose file: `$ docker-compose -f project-z-compose.yaml up -d `.  
