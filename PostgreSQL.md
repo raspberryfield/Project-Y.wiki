@@ -1,9 +1,9 @@
-## Postgres  
+# Postgres  
 Main database for this project.  
 
 All clients mentioned here comes with the postgres installation.  
 
-### Installation  
+## Installation  
 Install postgres:  
     `$ sudo apt update`  
     `$ sudo apt-get install postgres postgresql-contrib`  
@@ -23,10 +23,10 @@ ref. [https://www.digitalocean.com/community/tutorials/how-to-install-and-use-po
 
 This postgres account can be used in two ways to interact with postgres.  
 
-### Connect to the postgres instance  
+## Connect to the postgres instance  
 **#** means that you are using a PostgreSQL interactive terminal with psql, (described in the connect section). 
 
-#### Method 1. Switch to postgres account:  
+### Method 1. Switch to postgres account:  
 Switch to postgres user:  
     `$ sudo -i -u postgres`  
 This command lets you run a shell with root previligies for the postgres user. Use `exit` to exit the shell. You can use the command `$ whoami` to see which user you are actually using.  
@@ -42,12 +42,12 @@ With this method, note which default working directory you get:
 (print working directory).. 
 When you are using commands in this guide with this method, you should work with files in this dircetory.  
 
-#### Method 2. Use psql directly  
+### Method 2. Use psql directly  
 Open a postgres prompt with psql from your current account:  
     `$ sudo -u postgres psql`  
 Use `# \q` to exit psql.  
 
-#### List Databases  
+### List Databases  
 List databases:  
     `# \l`  
 A few words about the default databases:  
@@ -55,10 +55,10 @@ A few words about the default databases:
 - **template1** - is a skeleton database that is used as e.g. a tempale to creating other databases, you might want to modified this one for advanced options.  
 - **template0** - is also a template database but should be left untouched so you always have a pure default template.  
 
-### Sample Data
+## Sample Data
 A database is nothing without data. Here are some pointers how to populate a postgres database.  
 
-#### Manually Create Data
+### Manually Create Data
 Create a database 'my_db':  
     `# CREATE DATABASE my_db;`  
 
@@ -88,7 +88,7 @@ See Inserted values:
 If you want to delete the dabase (drop in db language):  
     `# DROP DATABASE my_db;`  
 
-#### Restore a Backup File
+### Restore a Backup File
 You can create a database from a backup file (restore).  
 
 > Note! All examples are using *Method 1* to connect as described in the connect section.  
@@ -107,7 +107,7 @@ Now it is possible to read data into the newly created db:
 
 > The **dvdrental.tar** file is from: [https://www.postgresqltutorial.com/postgresql-sample-database/](https://www.postgresqltutorial.com/postgresql-sample-database/). The file is included in Project-Z in the Z-Postgres folder.  
 
-#### Create a Backup File  
+### Create a Backup File  
 Use the **pq_dump** client to create a backup sql script file:  
     `$ pg_dump --create newdb > newdb_bak.sql`  
 Without the **---create** flag, the default script does not create the database itself, it is often convenient to have it included.  

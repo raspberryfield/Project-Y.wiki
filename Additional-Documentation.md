@@ -5,7 +5,6 @@ Information not directly related to Project-Z is kept in this section. Example o
 - [PostgreSQL](PostgreSQL)  
 - [MySQL](#mysql)  
 
-
 ## MySQL  
 Main database to act as a source system.  
 
