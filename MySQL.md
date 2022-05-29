@@ -19,7 +19,7 @@ Connect with mysql client and root user:
 > Note! When connected **mysql >** will be prompted. When you see this sign **>** it means that the command must be executed with the mysql CLI client connected.  
 
 ## Useful commands  
-Version:
+Version:  
     `> select version();`  
 Exit:  
     `> exit`  
@@ -29,38 +29,53 @@ Switch db:
     `use <name of db>;`  
 List tables:  
     `show tables;`  
+> Note! In MySQL create or show schema is synonym with database. [https://dev.mysql.com/doc/refman/8.0/en/create-database.html](https://dev.mysql.com/doc/refman/8.0/en/create-database.html).    
 
-## Load Data from file (imdb example)  
-I want to work with some data about movies and actors. The best place for that is probably imdb. 
-Here is some information about imdb datasets: [https://www.imdb.com/interfaces/](https://www.imdb.com/interfaces/).  
-Files can be downloaded here: [https://datasets.imdbws.com/](https://datasets.imdbws.com/).  
 
-> Note! Read the interface documentation. To be able to follow the next steps. The steps here are only examples!   
+## Load Data from file  
+I wanted to create example data with movies (it's something everyone can relate to and easy to sort by different attributes). However, it turns out that it's hard to find simple, easy-to-use free movie data. (Don't even think to use imdb data!). After some digging, I found this post, it really hit me with the long background description: [https://www.kaggle.com/datasets/stephanerappeneau/350-000-movies-from-themoviedborg](https://www.kaggle.com/datasets/stephanerappeneau/350-000-movies-from-themoviedborg).  
 
 ### Step 1.
-Download and extract the files from the links above.  
+Download and extract the files from the link above.  
 
-> Tip! Open the **.tsv** file with LibreOffice to get a preview of the data.  
+> Tip! Open the **.csv** file with LibreOffice or Visuel Studio Code to get a preview of the data.  
 
 ### Step 2.  
 Create a database and table. Inspect the file to see how it looks and name the columns accordingly.  
 
 Create a database:  
-    `> CREATE DATABASE imdb;`  
+    `> CREATE DATABASE moviedb;`  
 Switch to it:  
-    `> USE imdb;`  
+    `> USE moviedb;`  
 See current db:
     `SELECT DATABASE();`  
 
 Create table:  
 ```
-CREATE TABLE people (
-    id VARCHAR(255),
-    name LONGTEXT,
-    birth_year VARCHAR(255),
-    death_year VARCHAR(255),
-    primary_profession VARCHAR(255),
-    known_for_titles VARCHAR(255)
+CREATE TABLE movies (
+    id INT,
+    budget INT,
+    genres VARCHAR(255),
+    imdb_id VARCHAR(255),
+    original_language VARCHAR(255),
+    original_title VARCHAR(255),
+    overview LONGTEXT,
+    popularity VARCHAR(255),
+    production_companies VARCHAR(255),
+    production_countries VARCHAR(255),
+    release_date VARCHAR(255),
+    revenue BIGINT,
+    runtime VARCHAR(255),
+    spoken_languages VARCHAR(255),
+    status VARCHAR(255),
+    tagline LONGTEXT,
+    title VARCHAR(255),
+    vote_average FLOAT,
+    vote_count INT,
+    production_companies_number INT,
+    production_countries_number INT,
+    spoken_languages_number INT,
+    PRIMARY KEY (id)
 );
 ```
 
@@ -68,22 +83,22 @@ CREATE TABLE people (
 The file you want to read, must be in a directory path that your mysql instance is configured to allow to read from. To get a list of allowed directories:  
     `> SHOW VARIABLES LIKE "secure_file_priv";`  
 Example to copy from current diretory to allowed directory path (sudo is needed):  
-    `$ sudo cp data.tsv /var/lib/mysql-files/`  
+    `$ sudo cp AllMoviesDetailsCleaned.csv /var/lib/mysql-files/`  
 List files in directory:  
     `$ sudo ls --all /var/lib/mysql-files/`  
 
 > Note! Make sure you are using the right database (so easy to miss, even for senior DBAs).  
 In mysql cli (IGNORE will ignore error rows.):  
 ```
-LOAD DATA INFILE '/var/lib/mysql-files/data.tsv' IGNORE
-INTO TABLE people 
-FIELDS TERMINATED BY '\t' 
+LOAD DATA INFILE '/var/lib/mysql-files/AllMoviesDetailsCleaned.csv' IGNORE
+INTO TABLE movies 
+FIELDS TERMINATED BY ';' 
 ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 ROWS;
 ```  
 
-> Note! \N is treated as a synonym for NULL in MySQL.  
+> Note! If present in file; '\N' is treated as a synonym for NULL in MySQL.  
 
 Show warnings:  
     `> show warnings`  
@@ -101,8 +116,45 @@ cd to right path:
 
 ### Step 4.  
 Make sure data was read:  
-    `> select * from people limit 100;`  
+    `> select * from movies limit 100;`  
 
- 
+## Other scripts to insert data for this example:  
+Copy crew data:  
+    `$ sudo cp AllMoviesCastingRaw.csv /var/lib/mysql-files/`  
+
+Create table for crew:  
+```
+CREATE TABLE crew (
+    movie_id VARCHAR(255),
+    actor1_name VARCHAR(255),
+    actor1_gender VARCHAR(255),
+    actor2_name VARCHAR(255),
+    actor2_gender VARCHAR(255),
+    actor3_name VARCHAR(255),
+    actor3_gender VARCHAR(255),
+    actor4_name VARCHAR(255),
+    actor4_gender VARCHAR(255),
+    actor5_name VARCHAR(255),
+    actor5_gender VARCHAR(255),
+    actor_number VARCHAR(255),
+    director_name VARCHAR(255),
+    director_gender VARCHAR(255),
+    director_number VARCHAR(255),
+    producer_name VARCHAR(255),
+    producer_number VARCHAR(255),
+    screeplay_name VARCHAR(255),
+    editor_name VARCHAR(255)
+);
+```  
+Read data from file:  
+```
+LOAD DATA INFILE '/var/lib/mysql-files/AllMoviesCastingRaw.csv' IGNORE
+INTO TABLE crew 
+FIELDS TERMINATED BY ';' 
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+```
+
 
 
