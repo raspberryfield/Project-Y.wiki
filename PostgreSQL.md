@@ -3,7 +3,7 @@ Main database for this project.
 
 All clients mentioned here comes with the postgres installation.  
 
-## Installation  
+## Installation (Ubuntu Desktop) 
 Install postgres:  
     `$ sudo apt update`  
     `$ sudo apt-get install postgres postgresql-contrib`  
@@ -123,4 +123,4 @@ Move the file to a more convenient folder:
 
 Use an editor of your choice to look at the file and get a feeling about how it works.  
 
-Back to [Index](#index) 
+Back to [Index](Additional-Documentation#index)  

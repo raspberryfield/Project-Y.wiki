@@ -3,15 +3,5 @@ Information not directly related to Project-Z is kept in this section. Example o
 
 ## Index
 - [PostgreSQL](PostgreSQL)  
-- [MySQL](#mysql)  
+- [MySQL](MySQL)  
 
-## MySQL  
-Main database to act as a source system.  
-
-### Useful commands  
-List all DBs:  
-    `show databases;`  
-Switch db:  
-    `use <name of db>;`  
-List tables:  
-    `show tables;`  
