@@ -118,7 +118,7 @@ cd to right path:
 Make sure data was read:  
     `> select * from movies limit 100;`  
 
-## Other scripts to insert data for this example:  
+### Other scripts to insert data for this example:  
 Copy crew data:  
     `$ sudo cp AllMoviesCastingRaw.csv /var/lib/mysql-files/`  
 
@@ -156,5 +156,11 @@ LINES TERMINATED BY '\n'
 IGNORE 1 ROWS;
 ```
 
+## Create a Data Dump  
+How to backup a database and create a *.sql* file:  
+    `$ sudo mysqldump --databases moviedb > moviedb_dump.sql`  
+Gzip the file:  
+    `$ gzip moviedb_dump.sql`  
+The command will create a compressed file with extension *.gz* e.g. `moviedb_dump.sql.gz` and remove the original file.  
 
 
