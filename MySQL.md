@@ -9,8 +9,15 @@ Install MySQL:
     `$ sudo apt install mysql-server`  
 Make sure it is running:  
     `$ sudo systemctl start mysql.service`  
-Check status of MySQL:
+Check status of MySQL:  
     `$ systemctl status mysql.service`  
+How to stop service:  
+    `$ sudo systemctl stop mysql.service`
+
+Avoid auto start of service (and later port conflict with docker port binding of port 3306):  
+    `$ sudo systemctl disable mysql.service`  
+Enable it again (including auto start):  
+    `$ sudo systemctl enable mysql.service`
 
 ## Connect  
 Connect with mysql client and root user: 
@@ -163,4 +170,9 @@ Gzip the file:
     `$ gzip moviedb_dump.sql`  
 The command will create a compressed file with extension *.gz* e.g. `moviedb_dump.sql.gz` and remove the original file.  
 
+Or pipe it:  
+    `$ sudo mysqldump --databases moviedb | gzip > moviedb_dump.sql.gz`  
 
+## Restore a Data Dump  
+You need to unzip the dump first and then read it. If the dump already contains the create database statements (which it do when creating a dump with the --databases flag), simply use this command:  
+    `$ gunzip < moviedb_dump.sql.gz | sudo mysql`  
