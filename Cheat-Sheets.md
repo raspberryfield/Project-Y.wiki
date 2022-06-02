@@ -78,6 +78,12 @@ Remove all images:
     `$ docker rmi -f $(docker images -a -q)`  
 > Note! Remove the containers before you remove the images.  
 
+Dangling images are images that are no longer in use because a new one has been built. If you list images and see images with the name **<none>** they are probably dangling images (could be exceptions with intermediate builds, something like that).  
+List dangling images:  
+    `$ docker images -f dangling=true`  
+Remove dangling images:  
+    `$ docker rmi $(docker images -f dangling=true -q)`  
+
 ### Volume  
 List volumes:  
     `$ docker volume ls`  
