@@ -55,7 +55,8 @@ We need the ISO file (ISO files are a standard that are a direct representation 
 3. Create a Share between the host and the VM  
     - Create a folder on your PC that you want to share (I have a folder named *Share* in the same path as the VM).  
     - Settings-> Shared Folders-> [click on the folder icon with a green plus sign]-> Folder Path-> Other-> [Choose you Share folder].
-    - In the same step as above, assign a drive letter e.g. *G:* as mount point. The folder will be presented as a drive to the VM.  
+    - In the same step as above, assign a drive letter e.g. *G:* as mount point. The folder will be presented as a drive to the VM (might not work for Linux distros).  
+    - Check Auto mount and make permanent.  
 
 ## Start and Install Ubuntu  
 A few notes while installing Ubuntu:  
@@ -67,6 +68,7 @@ A few notes while installing Ubuntu:
 3. User settings of Ubuntu:  
     - Your name/username (choose the same name)  
     - Computer name: e.g. 'y-ubuntu-vm01'  
+    - Will show up in terminal as `<name>@<computer name>:/home$`.
     - Just follow the installation and restart when asked to.  
     - Done!  
 
@@ -76,7 +78,16 @@ A few notes while installing Ubuntu:
 To avoid conflicts between VirtualBox short commands and the VMs commands, the **right ctrl** button has a special purpose. It can't be used in the VM, it is dedicated for short commands for VirtualBox.   
 
 Some common commands:  
-    - Host + f - Full screen mode.
+    - Host + f - Full screen mode. (make sure **View: Auto resize guest display** is checked.)
+
+### Copy and Paste between Host and VM
+Enable copy and paste between host and VM:  
+    - Settings: General-> Advanced-> Shared Clipboard-> [Bidirectional]  
+
+### Shutting down  
+There are two ways of shutting down your VM:  
+1. Fro the VM itself, just shut it down as normal.  
+2. From the VirtualBox Manager, always use the option *send shutdown signal*, this is safe. If you use the other option, it is emulating that somone would unplug the cable from the computer.  
 
 ## Troubleshooting
 ### Create a VM - Troubleshooting  
@@ -101,5 +112,27 @@ This is due to some drivers need to be installed to the VM so it can work more i
 
 Do as the instruction says (kinnda) and execute: `sudo apt-get install build-essential gcc make perl dkms` and **restart** the VM. Now, try again.  
 
+### Don't have permission to access the Shared Folder  
+1. If the share can be mounted, check the group:  
+    `$ grep vboxsf /etc/group`  
+2. Check groups for user:  
+    `$ id <your username>`  
+3. Add user to group:  
+    `$ sudo usermod -a -G vboxsf <username>`  
+4. Check that user was added:  
+    `$ id <username>`  
+5. **reboot**  
 
-    
+### Error when trying to save changes in Shared Folder (VM)  
+Several Graphical Editors on Ubuntu have problem to save changes to Folders and Files in a Shared Folder when using VirtualBox. You might get an error like *Text file busy*.  
+
+This has been reported and discussed many times, see: [https://unix.stackexchange.com/questions/52951/gedit-wont-save-a-file-on-a-virtualbox-share-text-file-busy](https://unix.stackexchange.com/questions/52951/gedit-wont-save-a-file-on-a-virtualbox-share-text-file-busy)  
+
+My work around is that I teat the share as a FTP, I never work in it directly. Only use the share for staging files. When copying files to the share, I only use terminal based programs, they don't encounter this problem. Even terminal based editors don't have this problem. Commands like *cp*, *nano* etc. all work fine.  
+
+## General Ubuntu tips  
+
+### Activate create Document option on right click  
+To activate the option to create a document on right click:  
+    `$ touch ~/Templates/Empty\ Document `  
+
