@@ -10,19 +10,25 @@ A few notes:
 The installation process is still somewhat cumbersome and something I hope to be able to address in the near future.  
 
 ## Prerequisites  
-Read the *Docker* section in this wiki, it is very important that you get a feeling about what docker or containerization are.  
+Read the *Docker* section and the *VistualBox* in this wiki, it is very important that you get a feeling about what docker or containerization are.  
 
 We asume that you have **basic*** knowledge about the following:  
+- Virtualization (Docker and VirtualBox)  
 - Git  
 - Programming (any language)  
 
 ## Installation Steps  
 Read the *Prerequisites* before you continue.  
 
-> Tip! Additional information about the different steps can be found in a readme.md file in each subfolder.  
+> Note! Only Ubuntu has been tested.   
 
-1. Install **Docker**.  
-1. Clone or Download the git repo **Project-Z**.  
+1. Install [Docker (Ubuntu)](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository).  
+1. Make sure you can run `$ docker` commands without sudo, [link](https://docs.docker.com/engine/install/linux-postinstall/).  
+1. Install docker-compose: `$ sudo apt install docker-compose`.  
+1. Verify that docker and docker compose are installed:  
+    - `$ docker run hello-world`  
+    - `$ sudo apt install docker-compose`  
+1. Clone or Download the git repo **Project-Y**.  
 1. Run the script *./create-docker-env.sh* in the **/Docker/Env** folder, to create your credentials used in the different images.  
 1. Add this information to the file **/etc/hosts**:  
 ```
