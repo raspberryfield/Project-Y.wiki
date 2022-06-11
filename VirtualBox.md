@@ -72,6 +72,18 @@ A few notes while installing Ubuntu:
     - Just follow the installation and restart when asked to.  
     - Done!  
 
+## Running Out of Disk  
+If you run out of disk in your VM during any execution, the VM might go into a state when it cannot be used or rebooted. If this happens:  
+1. Force a shutdown of the VM.  
+1. In VirtualBox via the GUI, increase size of the virtual disk.  
+> NOTE! Just because the virtual disk has enough disk space now, it can't be detected by the VM. You need to allocate the unallocated free space from within the VM. But the VM can't be started because it is out of disk... See next steps how to solve this.  
+1. Attach the .iso file with the OS (Ubuntu desktop) you used earlier, and mark it as Live CD.
+1. Start the VM and choose to boot from the attached disk, this time choose to **TRY** Ubuntu, NOT install. I repeat, do not install!  
+1. From the live booted OS, use an applicaten called gparted to allocate the unallocated free disk space on the attached disk.  
+1. Thanks to this, it is now possible to boot your VM as normal with the previous settings and the disk will be detected with more space available.  
+
+> Tip! See this link for more detailed how-to: [https://technology.amis.nl/platform/virtualization-and-oracle-vm/ubuntu-vm-virtualbox-increase-size-disk-make-smaller-exports-distribution/](https://technology.amis.nl/platform/virtualization-and-oracle-vm/ubuntu-vm-virtualbox-increase-size-disk-make-smaller-exports-distribution/).  
+
 ## Tips when using Ubuntu in VirtualBox  
 
 ### Host key (or just Host)
