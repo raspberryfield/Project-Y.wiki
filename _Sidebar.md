@@ -6,6 +6,7 @@ All about Business Intelligence (BI)
     2.1 [Introduction to Docker](Docker#introduction-to-docker)  
     2.2 [Installation of Docker](Docker#installation-of-docker)  
     2.3 [Working with Docker containers](Docker#working-with-docker-containers)  
+1. [[VirtualBox]]
 2. [[Installation]]
 3. [[Nginx]]  
     3.1 [Introduction to Nginx](Nginx#introduction-to-nginx)  
