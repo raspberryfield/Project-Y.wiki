@@ -3,7 +3,7 @@ Main database for this project.
 
 All clients mentioned here comes with the postgres installation.  
 
-## Installation (Ubuntu Desktop) 
+## Installation PostgreSQL (Ubuntu Desktop) 
 Install postgres:  
     `$ sudo apt update`  
     `$ sudo apt-get install postgres postgresql-contrib`  
@@ -22,6 +22,22 @@ About the *postgres* account:
 ref. [https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20-04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20-04)  
 
 This postgres account can be used in two ways to interact with postgres.  
+
+## Installation psql (CLI tool PostgreSQL)  
+psql is a CLI tool to interact with postgres instances. It is included in the postgres installation.
+
+If you want to install **psql** without **postgres**, you can run this command:  
+    `$ sudo apt-get install -y postgresql-client`  
+
+Get the version of psql:  
+    `$ psql --version`  
+
+About WARNING Major version:  
+    `psql (12.9 (Ubuntu 12.9-0ubuntu0.20.04.1), server 14.2 (Debian 14.2-1.pgdg110+1))
+WARNING: psql major version 12, server major version 14.
+         Some psql features might not work.
+`  
+A warning like this is most likely that the latest version provided by e.g. your host apt, is not the same as the latest version provided by the official docker image. Sticking to the latest version that are provided, a missmatch like this should be fine.  
 
 ## Connect to the postgres instance  
 **#** means that you are using a PostgreSQL interactive terminal with psql, (described in the connect section). 

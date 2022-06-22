@@ -9,7 +9,7 @@
     - [Visual Studio Code](#visual-studio-code)
 - [Git](#git)
 - [YAML](#yaml)  
-- [psql](#psql)  
+- [Nautilus](#nautilus)  
 
 # Visual Studio Code  
 General IDE for several programming languages.  
@@ -102,23 +102,13 @@ Usage:
 
 Back to [Index](#index) 
 
-## psql  
-psql is a CLI tool to interact with postgres instances. It is included in the postgres installation:  
-    `$ sudo apt-get install postgresql postgresql-contrib`  
-(*postgresql-contrib*, provides some additional feaures).  
+## Nautilus  
+Nautilus is the official file manager for the GNOME desktop. It is used for sftp file transfers in some tutorials in project-Y. The default file manager on Ubuntu is often nautilus and an installation is not required.    
 
-If you want to install **psql** without **postgres**, you can run this command:  
-    `$ sudo apt-get install -y postgresql-client`  
+You can read more about it here: [https://installati.one/ubuntu/20.04/nautilus/](https://installati.one/ubuntu/20.04/nautilus/).  
 
-Get the version of psql:  
-    `$ psql --version`  
-
-About WARNING Major version:  
-    `psql (12.9 (Ubuntu 12.9-0ubuntu0.20.04.1), server 14.2 (Debian 14.2-1.pgdg110+1))
-WARNING: psql major version 12, server major version 14.
-         Some psql features might not work.
-`  
-A warning like this is most likely that the latest version provided by e.g. your host apt, is not the same as the latest version provided by the official docker image. Sticking to the latest version that are provided, a missmatch like this should be fine.  
-
+Install nautilus:  
+    `$ sudo apt-get update`  
+    `$ sudo apt-get -y install nautilus`  
 
 Back to [Index](#index)
